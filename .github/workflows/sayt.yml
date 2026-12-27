@@ -1,0 +1,51 @@
+name: Saytni joylash
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  joylash:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Yangi manba arxivi bo'lsa ochish
+        run: |
+          if [ -f manba.zip ]; then
+            rm -rf src public supabase
+            unzip -oq manba.zip && rm manba.zip
+            # javoblar, kalitlar va o'quvchi ma'lumoti ochiq repoga tushmasin
+            if [ -d src/data/bank ] || find . -path ./.git -prune -o \( -name 'mock_baza*' -o -name 'ms-math-nusxa*' -o -name '*.json.gz' \) -print | grep -q .; then echo 'MAXFIY FAYL BOR'; exit 1; fi
+            printf 'node_modules\ndist\n.env\n.env.local\n' > .gitignore
+            git config user.name github-actions
+            git config user.email github-actions@github.com
+            git add -A && git commit -qm "Sayt manbasi yangilandi" && git push
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: npm run build && cp dist/index.html dist/404.html
+        env:
+          VITE_BASE: ${{ steps.pages.outputs.base_path }}/
+          VITE_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          VITE_SUPABASE_URL: https://mgfkycwatvvtmhhlsrfz.supabase.co
+          VITE_SUPABASE_ANON_KEY: sb_publishable_VQBE9Q0s9fCzhwEQNF3E0A_16Y5Py2L
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

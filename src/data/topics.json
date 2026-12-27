@@ -1,0 +1,1666 @@
+[
+{
+"id": "633d4fa1-0bfd-5b82-ae44-a9f838dcde4e",
+"slug": "natural-sonlar",
+"no": 1,
+"title": "Natural sonlar va to‘rt amal",
+"subject": "Algebra",
+"section": "I. Natural va butun sonlar",
+"description": "Natural sonlar, xona birliklari va ular ustida to‘rt amal (amallar tartibi va qulay hisoblash)",
+"formula": "a+b\\cdot c-d:e",
+"count": 119,
+"lv": [
+41,
+54,
+24
+]
+},
+{
+"id": "1be3e5fb-8961-525b-be36-05a06769b33b",
+"slug": "bolinish-belgilari",
+"no": 2,
+"title": "Bo‘linish belgilari",
+"subject": "Algebra",
+"section": "I. Natural va butun sonlar",
+"description": "Bo‘linish belgilari (2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 15, 25, 36, 45)",
+"formula": "3\\mid n\\iff 3\\mid(a_1+\\dots+a_k)",
+"count": 246,
+"lv": [
+86,
+84,
+76
+]
+},
+{
+"id": "b83a43f2-116d-570e-815f-d9c0a7f83011",
+"slug": "tub-sonlar",
+"no": 3,
+"title": "Tub va murakkab sonlar. O‘zaro tub sonlar",
+"subject": "Algebra",
+"section": "I. Natural va butun sonlar",
+"description": "Tub va murakkab sonlar. O‘zaro tub sonlar",
+"formula": "\\text{EKUB}(a;b)=1",
+"count": 271,
+"lv": [
+86,
+93,
+92
+]
+},
+{
+"id": "5a43a64f-98d8-59bc-8cc0-9c6c0c56913d",
+"slug": "ekub-va-ekuk",
+"no": 4,
+"title": "Tub ko‘paytuvchilarga ajratish. EKUB va EKUK",
+"subject": "Algebra",
+"section": "I. Natural va butun sonlar",
+"description": "Sonlarni tub ko‘paytuvchilarga ajratish. EKUB va EKUK (Yevklid algoritmi va hayotiy masalalar)",
+"formula": "\\text{EKUB}\\cdot\\text{EKUK}=ab",
+"count": 264,
+"lv": [
+86,
+84,
+94
+]
+},
+{
+"id": "421f8da4-4edf-5890-b072-2dd2396a3b6d",
+"slug": "boluvchilar-soni",
+"no": 5,
+"title": "Bo‘luvchilar soni va yig‘indisi. Faktorial",
+"subject": "Algebra",
+"section": "I. Natural va butun sonlar",
+"description": "Bo‘linuvchanlik. Natural bo‘luvchilar soni va yig‘indisi. Faktorial va ko‘paytma oxiridagi nollar soni",
+"formula": "\\tau(n)=(\\alpha+1)(\\beta+1)",
+"count": 244,
+"lv": [
+75,
+80,
+89
+]
+},
+{
+"id": "80634c95-1e92-5284-8e2f-d27282955d86",
+"slug": "qoldiqli-bolish",
+"no": 6,
+"title": "Qoldiqli bo‘lish va uning xossalari",
+"subject": "Algebra",
+"section": "I. Natural va butun sonlar",
+"description": "Qoldiqli bo‘lish va uning xossalari",
+"formula": "a=bq+r,\\ 0\\le r<b",
+"count": 263,
+"lv": [
+85,
+84,
+94
+]
+},
+{
+"id": "fa63aadf-369d-50b8-ba7f-40ea5849fbb7",
+"slug": "oxirgi-raqam",
+"no": 7,
+"title": "Oxirgi raqam va taqqoslama asoslari",
+"subject": "Algebra",
+"section": "I. Natural va butun sonlar",
+"description": "Sonning oxirgi raqami va taqqoslama asoslari",
+"formula": "a\\equiv b\\pmod{10}",
+"count": 240,
+"lv": [
+71,
+75,
+94
+]
+},
+{
+"id": "46b808ea-48e7-5a3e-a8b2-3e2b632ae991",
+"slug": "oddiy-kasrlar",
+"no": 8,
+"title": "Oddiy kasrlar: qisqartirish va taqqoslash",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "Oddiy kasrlar, kasrlarni qisqartirish, umumiy maxraj va kasrlarni taqqoslash",
+"formula": "\\frac{ak}{bk}=\\frac ab",
+"count": 254,
+"lv": [
+77,
+84,
+93
+]
+},
+{
+"id": "d18d1d74-cb4d-5c8e-9b78-cf8cc4b8230f",
+"slug": "kasrlar-ustida-amallar",
+"no": 9,
+"title": "Oddiy va aralash kasrlar ustida amallar",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "Oddiy va aralash kasrlar ustida amallar. Ko‘p qavatli (kasrli) ifodalar",
+"formula": "\\frac ab+\\frac cd=\\frac{ad+bc}{bd}",
+"count": 248,
+"lv": [
+68,
+86,
+94
+]
+},
+{
+"id": "d06b329e-5829-5e30-8850-a472b7ec0b06",
+"slug": "onli-kasrlar",
+"no": 10,
+"title": "O‘nli kasrlar va ular ustida amallar",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "O‘nli kasrlar va ular ustida amallar",
+"formula": "0{,}25=\\frac14",
+"count": 242,
+"lv": [
+78,
+76,
+88
+]
+},
+{
+"id": "431736bd-f28b-5edd-8825-cb9b9332b068",
+"slug": "davriy-kasrlar",
+"no": 11,
+"title": "Cheksiz davriy o‘nli kasrlar",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "Cheksiz davriy o‘nli kasrlar va ularni oddiy kasrga aylantirish",
+"formula": "0{,}(ab)=\\frac{\\overline{ab}}{99}",
+"count": 246,
+"lv": [
+76,
+77,
+93
+]
+},
+{
+"id": "5837704a-46a5-5dc8-8097-c7adc5721e7f",
+"slug": "ratsional-sonlar-va-modul",
+"no": 12,
+"title": "Manfiy va ratsional sonlar. Modul",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "Manfiy sonlar, ratsional sonlar, son o‘qi va sonning moduli (boshlang‘ich tushuncha)",
+"formula": "|a|=\\begin{cases}a,&a\\ge0\\\\-a,&a<0\\end{cases}",
+"count": 249,
+"lv": [
+78,
+77,
+94
+]
+},
+{
+"id": "3c570338-5340-5f8a-bb4e-b5246cd46bd6",
+"slug": "nisbat-va-proporsiya",
+"no": 13,
+"title": "Nisbat, proporsiya va o‘lchov birliklari",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "Nisbat, proporsiya va o‘lchov birliklarini aylantirish",
+"formula": "\\frac ab=\\frac cd\\iff ad=bc",
+"count": 237,
+"lv": [
+68,
+75,
+94
+]
+},
+{
+"id": "7e4dabac-21b2-56cd-89f8-d33a6a7b8ce6",
+"slug": "proporsionallik",
+"no": 14,
+"title": "To‘g‘ri va teskari proporsionallik. Masshtab",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "To‘g‘ri va teskari proporsionallik. Qismlarga ajratish va masshtab",
+"formula": "y=kx,\\quad y=\\frac kx",
+"count": 237,
+"lv": [
+68,
+75,
+94
+]
+},
+{
+"id": "f40ea1e1-89eb-5726-99cf-8d4607456fa5",
+"slug": "foizlar",
+"no": 15,
+"title": "Foizlar: asosiy masalalar",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "Foizlar va foizga oid asosiy masalalar",
+"formula": "p\\%=\\frac p{100}",
+"count": 232,
+"lv": [
+67,
+76,
+89
+]
+},
+{
+"id": "d597e8c1-9f72-5773-865e-d5b8278bbba8",
+"slug": "murakkab-foizlar",
+"no": 16,
+"title": "Foizli o‘sish, kamayish va murakkab foizlar",
+"subject": "Algebra",
+"section": "II. Kasrlar, ratsional sonlar, nisbat va foiz",
+"description": "Foizli o‘sish, kamayish, ketma-ket o‘zgarish va murakkab foizlar",
+"formula": "S=a\\left(1+\\frac p{100}\\right)^n",
+"count": 234,
+"lv": [
+66,
+76,
+92
+]
+},
+{
+"id": "6916109a-d396-5a2a-81f8-0731b25d4c38",
+"slug": "natural-daraja",
+"no": 17,
+"title": "Natural ko‘rsatkichli daraja",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Natural ko‘rsatkichli daraja va uning xossalari",
+"formula": "a^m\\cdot a^n=a^{m+n}",
+"count": 248,
+"lv": [
+78,
+76,
+94
+]
+},
+{
+"id": "3715906b-a1e7-5d30-9414-baf9e9d1dcf4",
+"slug": "butun-daraja",
+"no": 18,
+"title": "Butun ko‘rsatkichli daraja. Standart shakl",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Butun (nol va manfiy) ko‘rsatkichli daraja. Sonning standart shakli",
+"formula": "a^{-n}=\\frac1{a^n}",
+"count": 219,
+"lv": [
+67,
+67,
+85
+]
+},
+{
+"id": "e6632b66-4f54-5f2d-a843-1008f5030880",
+"slug": "birhadlar",
+"no": 19,
+"title": "Birhadlar va ular ustida amallar",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Birhadlar va ular ustida amallar",
+"formula": "3a^2b\\cdot2ab^3=6a^3b^4",
+"count": 240,
+"lv": [
+77,
+76,
+87
+]
+},
+{
+"id": "2be13888-0d2e-58db-bfae-c29357975867",
+"slug": "kophadlar",
+"no": 20,
+"title": "Ko‘phadlar: qo‘shish, ayirish, ko‘paytirish",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Ko‘phadlar: standart ko‘rinish, qo‘shish, ayirish va ko‘paytirish",
+"formula": "(a+b)(c+d)=ac+ad+bc+bd",
+"count": 236,
+"lv": [
+66,
+76,
+94
+]
+},
+{
+"id": "e5317035-e233-5b75-b0c4-a780cc00c8f2",
+"slug": "bezu-va-gorner",
+"no": 21,
+"title": "Ko‘phadlarni bo‘lish. Bezu va Gorner",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Ko‘phadlarni bo‘lish. Bezu teoremasi va Gorner sxemasi",
+"formula": "P(x):(x-a)\\ \\Rightarrow\\ r=P(a)",
+"count": 209,
+"lv": [
+66,
+67,
+76
+]
+},
+{
+"id": "ea7f3f6c-8e00-5633-b015-14d137d272f2",
+"slug": "qisqa-kopaytirish-kvadratlar",
+"no": 22,
+"title": "Qisqa ko‘paytirish: kvadratlar",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Qisqa ko‘paytirish formulalari (1-qism): kvadratlar $(a \\pm b)^2$, $a^2 - b^2$",
+"formula": "(a\\pm b)^2=a^2\\pm2ab+b^2",
+"count": 219,
+"lv": [
+66,
+68,
+85
+]
+},
+{
+"id": "8b08489e-b0f2-5804-985c-5f00c9a1106c",
+"slug": "qisqa-kopaytirish-kublar",
+"no": 23,
+"title": "Qisqa ko‘paytirish: kublar",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Qisqa ko‘paytirish formulalari (2-qism): kublar $(a \\pm b)^3$, $a^3 \\pm b^3$ va qo‘llanilishi",
+"formula": "a^3+b^3=(a+b)(a^2-ab+b^2)",
+"count": 217,
+"lv": [
+67,
+67,
+83
+]
+},
+{
+"id": "a65720af-f64a-5072-9b65-0adee2bc865a",
+"slug": "kopaytuvchilarga-ajratish",
+"no": 24,
+"title": "Ko‘paytuvchilarga ajratish usullari",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Ko‘phadlarni ko‘paytuvchilarga ajratish usullari (umumiy ko‘paytuvchi, guruhlash, formula)",
+"formula": "x^2-5x+6=(x-2)(x-3)",
+"count": 218,
+"lv": [
+66,
+67,
+85
+]
+},
+{
+"id": "9f1e22bf-46b2-5959-bb9b-31956bf2f66e",
+"slug": "algebraik-kasrlar",
+"no": 25,
+"title": "Algebraik kasrlarni qisqartirish",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Ratsional (algebraik) kasrlar va ularni qisqartirish",
+"formula": "\\frac{a^2-b^2}{a-b}=a+b",
+"count": 209,
+"lv": [
+66,
+67,
+76
+]
+},
+{
+"id": "9315e7bc-b343-5760-969b-b37f817116b8",
+"slug": "algebraik-kasrlar-ustida-amallar",
+"no": 26,
+"title": "Algebraik kasrlar ustida amallar",
+"subject": "Algebra",
+"section": "III. Daraja, ko‘phadlar va algebraik ifodalar",
+"description": "Algebraik kasrlar ustida amallar va ifodalarni soddalashtirish",
+"formula": "\\frac1x-\\frac1{x+1}=\\frac1{x(x+1)}",
+"count": 209,
+"lv": [
+66,
+67,
+76
+]
+},
+{
+"id": "c9ea5241-81ce-5923-9e3f-3ae7fceed8bb",
+"slug": "kvadrat-ildiz",
+"no": 27,
+"title": "Arifmetik kvadrat ildiz va uning asosiy xossalari ($\\sqrt{a^2} = |a|$)",
+"subject": "Algebra",
+"section": "IV. Ildizlar va ratsional ko‘rsatkichli daraja",
+"description": "Arifmetik kvadrat ildiz va uning asosiy xossalari ($\\sqrt{a^2} = |a|$)",
+"formula": "\\sqrt{a^2}=|a|",
+"count": 212,
+"lv": [
+67,
+67,
+78
+]
+},
+{
+"id": "0f45812c-17f6-5a3b-ba49-4f182424ba7d",
+"slug": "ildizli-ifodalar",
+"no": 28,
+"title": "Ildizli ifodalarni soddalashtirish",
+"subject": "Algebra",
+"section": "IV. Ildizlar va ratsional ko‘rsatkichli daraja",
+"description": "Ildizli ifodalarni soddalashtirish va maxrajni irratsionallikdan qutqarish",
+"formula": "\\frac1{\\sqrt a}=\\frac{\\sqrt a}a",
+"count": 215,
+"lv": [
+66,
+67,
+82
+]
+},
+{
+"id": "63c4a1d7-abf1-50eb-9868-1b22d1deb63a",
+"slug": "murakkab-radikallar",
+"no": 29,
+"title": "Murakkab radikallar ($\\sqrt{a \\pm 2\\sqrt{b}}$) va ildizli ifodalarni taqqoslash",
+"subject": "Algebra",
+"section": "IV. Ildizlar va ratsional ko‘rsatkichli daraja",
+"description": "Murakkab radikallar ($\\sqrt{a \\pm 2\\sqrt{b}}$) va ildizli ifodalarni taqqoslash",
+"formula": "\\sqrt{3+2\\sqrt2}=1+\\sqrt2",
+"count": 206,
+"lv": [
+67,
+67,
+72
+]
+},
+{
+"id": "8d93b61c-eb2f-5d78-8c2e-4f113460ddd7",
+"slug": "n-darajali-ildiz",
+"no": 30,
+"title": "$n$-darajali ildiz va uning xossalari",
+"subject": "Algebra",
+"section": "IV. Ildizlar va ratsional ko‘rsatkichli daraja",
+"description": "$n$-darajali ildiz va uning xossalari",
+"formula": "\\sqrt[n]{a^m}=\\left(\\sqrt[n]a\\right)^m",
+"count": 208,
+"lv": [
+67,
+67,
+74
+]
+},
+{
+"id": "a073c871-0989-5b02-b003-7efe65f10631",
+"slug": "ratsional-daraja",
+"no": 31,
+"title": "Ratsional ko‘rsatkichli daraja",
+"subject": "Algebra",
+"section": "IV. Ildizlar va ratsional ko‘rsatkichli daraja",
+"description": "Ratsional ko‘rsatkichli daraja va darajali ifodalarni soddalashtirish",
+"formula": "a^{\\frac mn}=\\sqrt[n]{a^m}",
+"count": 209,
+"lv": [
+66,
+67,
+76
+]
+},
+{
+"id": "7463508b-621b-5b33-a91f-b6b2c48f42bc",
+"slug": "chiziqli-tenglamalar",
+"no": 32,
+"title": "Chiziqli tenglamalar",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Bir noma’lumli chiziqli tenglamalar va ayniyatlar",
+"formula": "ax=b\\ \\Rightarrow\\ x=\\frac ba",
+"count": 215,
+"lv": [
+66,
+67,
+82
+]
+},
+{
+"id": "78736b91-488b-5a5f-a9f0-1898bdfb6c2a",
+"slug": "chiziqli-sistemalar",
+"no": 33,
+"title": "Chiziqli tenglamalar sistemasi",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Ikki noma’lumli chiziqli tenglamalar sistemasi va yechish usullari",
+"formula": "\\begin{cases}a_1x+b_1y=c_1\\\\a_2x+b_2y=c_2\\end{cases}",
+"count": 218,
+"lv": [
+66,
+67,
+85
+]
+},
+{
+"id": "3ceaeeb7-fe6a-5b5d-be76-1969b311d1ab",
+"slug": "sistema-yechimlari-soni",
+"no": 34,
+"title": "Sistema yechimlari soni, grafik",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Chiziqli tenglamalar sistemasining yechimlari soni va grafikli talqini",
+"formula": "\\frac{a_1}{a_2}=\\frac{b_1}{b_2}\\ne\\frac{c_1}{c_2}",
+"count": 217,
+"lv": [
+66,
+67,
+84
+]
+},
+{
+"id": "33bb434a-bda9-53ac-ab4e-206db9bebefa",
+"slug": "kvadrat-tenglamalar",
+"no": 35,
+"title": "Kvadrat tenglamalar, diskriminant",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Kvadrat tenglamalar: chala va to‘la kvadrat tenglamalar, diskriminant",
+"formula": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+"count": 209,
+"lv": [
+57,
+67,
+85
+]
+},
+{
+"id": "cc2d5f7a-102c-575a-8280-82038be339ea",
+"slug": "viyet-teoremasi",
+"no": 36,
+"title": "Viyet teoremasi",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Viyet teoremasi va uning qo‘llanilishi (ildizlar ishorasi, simmetrik ifodalar)",
+"formula": "x_1+x_2=-p,\\ x_1x_2=q",
+"count": 200,
+"lv": [
+57,
+67,
+76
+]
+},
+{
+"id": "0d60f85d-62c9-59de-9a5c-9c3d351c75c9",
+"slug": "ratsional-tenglamalar",
+"no": 37,
+"title": "Ratsional tenglamalar",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Ratsional (kasr-ratsional) tenglamalar va aniqlanish sohasi (ODZ)",
+"formula": "\\frac{f(x)}{g(x)}=0",
+"count": 208,
+"lv": [
+66,
+67,
+75
+]
+},
+{
+"id": "4f1b3355-d1aa-54d3-9469-42047393b449",
+"slug": "bikvadrat-tenglamalar",
+"no": 38,
+"title": "Bikvadrat tenglama, belgilash usuli",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Bikvadrat va almashtirish usuli bilan yechiladigan yuqori darajali tenglamalar",
+"formula": "ax^4+bx^2+c=0",
+"count": 218,
+"lv": [
+66,
+67,
+85
+]
+},
+{
+"id": "9dbea1ef-0dc5-56d6-85c6-ca7251d483c1",
+"slug": "yuqori-darajali-tenglamalar",
+"no": 39,
+"title": "Yuqori darajali tenglamalar",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Simmetrik, qaytma va ko‘paytuvchilarga ajratib yechiladigan yuqori darajali tenglamalar",
+"formula": "x^3+ax^2+ax+1=0",
+"count": 209,
+"lv": [
+66,
+67,
+76
+]
+},
+{
+"id": "857ddbff-fe1c-5cce-ae62-129adc462dea",
+"slug": "yuqori-darajali-sistemalar",
+"no": 40,
+"title": "Yuqori darajali sistemalar",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Ikkinchi va yuqori darajali tenglamalar sistemasi (o‘rniga qo‘yish, simmetrik sistemalar)",
+"formula": "\\begin{cases}x+y=a\\\\xy=b\\end{cases}",
+"count": 208,
+"lv": [
+66,
+67,
+75
+]
+},
+{
+"id": "fee5c237-54bc-5d4e-805b-6c5c6f89001d",
+"slug": "modulli-tenglamalar",
+"no": 41,
+"title": "Modulli tenglamalar",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Modulli tenglamalar va ularning sistemalari",
+"formula": "|f(x)|=a\\iff f(x)=\\pm a",
+"count": 208,
+"lv": [
+66,
+67,
+75
+]
+},
+{
+"id": "ea257a00-745a-599f-a3da-aed0fbcdca1f",
+"slug": "irratsional-tenglamalar",
+"no": 42,
+"title": "Irratsional tenglamalar",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Irratsional tenglamalar va ularning sistemalari",
+"formula": "\\sqrt{f(x)}=g(x)",
+"count": 209,
+"lv": [
+66,
+67,
+76
+]
+},
+{
+"id": "ad50108b-ab28-5d8c-9621-115a4ebb2b36",
+"slug": "parametrli-chiziqli-tenglamalar",
+"no": 43,
+"title": "Parametrli chiziqli tenglamalar",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Parametrli chiziqli tenglamalar va sistemalar",
+"formula": "(a-1)x=a^2-1",
+"count": 219,
+"lv": [
+66,
+67,
+86
+]
+},
+{
+"id": "896afd63-3e85-524b-8561-d40975f52144",
+"slug": "parametrli-kvadrat-tenglamalar",
+"no": 44,
+"title": "Parametrli kvadrat tenglamalar",
+"subject": "Algebra",
+"section": "V. Tenglamalar va tenglamalar sistemasi",
+"description": "Parametrli kvadrat tenglamalar (ildizlar soni va joylashuvi — Milliy sertifikat / Skanavi)",
+"formula": "D(a)=b^2-4ac",
+"count": 199,
+"lv": [
+57,
+67,
+75
+]
+},
+{
+"id": "edc6a08c-5472-56ae-beab-9f205c32aae1",
+"slug": "sonli-tengsizliklar",
+"no": 45,
+"title": "Sonli tengsizliklar, oraliqlar",
+"subject": "Algebra",
+"section": "VI. Tengsizliklar va ularning sistemalari",
+"description": "Sonli tengsizliklar va ularning xossalari. Sonli oraliqlar",
+"formula": "a>b,\\ c<0\\Rightarrow ac<bc",
+"count": 219,
+"lv": [
+66,
+67,
+86
+]
+},
+{
+"id": "ead2977b-1e2e-58be-9ba4-e2d9556e173e",
+"slug": "chiziqli-tengsizliklar",
+"no": 46,
+"title": "Chiziqli tengsizliklar",
+"subject": "Algebra",
+"section": "VI. Tengsizliklar va ularning sistemalari",
+"description": "Bir noma’lumli chiziqli tengsizliklar va qo‘sh tengsizliklar",
+"formula": "a\\le kx+b<c",
+"count": 219,
+"lv": [
+67,
+67,
+85
+]
+},
+{
+"id": "0e35f11e-eebd-5834-9ec4-b226c0c127f9",
+"slug": "tengsizliklar-sistemasi",
+"no": 47,
+"title": "Tengsizliklar sistemasi",
+"subject": "Algebra",
+"section": "VI. Tengsizliklar va ularning sistemalari",
+"description": "Chiziqli tengsizliklar sistemasi va ikki o‘zgaruvchili tengsizliklarning grafikli talqini",
+"formula": "\\begin{cases}x>a\\\\x\\le b\\end{cases}",
+"count": 219,
+"lv": [
+66,
+67,
+86
+]
+},
+{
+"id": "b66c0dd1-5529-575b-a1c3-a7a9547e6dbb",
+"slug": "kvadrat-tengsizliklar",
+"no": 48,
+"title": "Kvadrat tengsizliklar",
+"subject": "Algebra",
+"section": "VI. Tengsizliklar va ularning sistemalari",
+"description": "Kvadrat tengsizliklar (parabola va intervallar usuli)",
+"formula": "ax^2+bx+c>0",
+"count": 209,
+"lv": [
+67,
+67,
+75
+]
+},
+{
+"id": "d2f67ffb-e0c6-5ea2-8752-b9c5d1d93ee1",
+"slug": "ratsional-tengsizliklar",
+"no": 49,
+"title": "Ratsional tengsizliklar",
+"subject": "Algebra",
+"section": "VI. Tengsizliklar va ularning sistemalari",
+"description": "Ratsional tengsizliklar va umumlashgan intervallar usuli",
+"formula": "\\frac{(x-a)(x-b)}{x-c}\\le0",
+"count": 219,
+"lv": [
+67,
+67,
+85
+]
+},
+{
+"id": "72c1d6af-f838-5cdf-bb9c-6edd54f4e640",
+"slug": "modulli-tengsizliklar",
+"no": 50,
+"title": "Modulli tengsizliklar",
+"subject": "Algebra",
+"section": "VI. Tengsizliklar va ularning sistemalari",
+"description": "Modulli tengsizliklar va ularning sistemalari",
+"formula": "|x|<a\\iff-a<x<a",
+"count": 219,
+"lv": [
+67,
+67,
+85
+]
+},
+{
+"id": "70153c3f-7806-5ddd-bae6-24d87bd5b078",
+"slug": "irratsional-tengsizliklar",
+"no": 51,
+"title": "Irratsional tengsizliklar",
+"subject": "Algebra",
+"section": "VI. Tengsizliklar va ularning sistemalari",
+"description": "Irratsional tengsizliklar va ularning sistemalari",
+"formula": "\\sqrt{f(x)}<g(x)",
+"count": 208,
+"lv": [
+66,
+67,
+75
+]
+},
+{
+"id": "dbdeb926-d695-54ef-9734-69536a098184",
+"slug": "klassik-tengsizliklar",
+"no": 52,
+"title": "Parametrli va klassik tengsizliklar",
+"subject": "Algebra",
+"section": "VI. Tengsizliklar va ularning sistemalari",
+"description": "Parametrli tengsizliklar va klassik tengsizliklar (Koshi tengsizligi, isbotlash)",
+"formula": "\\frac{a+b}2\\ge\\sqrt{ab}",
+"count": 222,
+"lv": [
+67,
+67,
+88
+]
+},
+{
+"id": "92c03de3-b9cf-5760-8238-0d9c53343e39",
+"slug": "funksiya-tushunchasi",
+"no": 53,
+"title": "Funksiya tushunchasi",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Funksiya tushunchasi, berilish usullari va qiymatini hisoblash",
+"formula": "y=f(x)",
+"count": 238,
+"lv": [
+76,
+77,
+85
+]
+},
+{
+"id": "0534f139-f590-51ec-ab45-4a16133b5c03",
+"slug": "aniqlanish-sohasi",
+"no": 54,
+"title": "Aniqlanish sohasi va qiymatlar to‘plami",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Funksiyaning aniqlanish sohasi ($D(f)$) va qiymatlar to‘plami ($E(f)$)",
+"formula": "D(\\sqrt x)=[0;\\ \\infty)",
+"count": 209,
+"lv": [
+67,
+67,
+75
+]
+},
+{
+"id": "04f6ebb4-dda8-5c9f-a8af-79126e8dccd7",
+"slug": "funksiya-xossalari",
+"no": 55,
+"title": "Funksiya xossalari",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Funksiyaning xossalari: juftlik-toqlik, o‘sish-kamayish, davriylik",
+"formula": "f(-x)=\\pm f(x)",
+"count": 209,
+"lv": [
+67,
+67,
+75
+]
+},
+{
+"id": "33dc480c-e5b1-573f-89a0-10ae7afba930",
+"slug": "teskari-funksiya",
+"no": 56,
+"title": "Murakkab va teskari funksiya",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Murakkab funksiya ($f(g(x))$) va teskari funksiya ($f^{-1}(x)$)",
+"formula": "f\\bigl(f^{-1}(x)\\bigr)=x",
+"count": 208,
+"lv": [
+66,
+67,
+75
+]
+},
+{
+"id": "0c0a5c77-7a16-5ec5-96fd-cce9730958ce",
+"slug": "chiziqli-funksiya",
+"no": 57,
+"title": "Chiziqli funksiya",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Chiziqli funksiya, burchak koeffitsiyenti va grafikli modellashtirish",
+"formula": "y=kx+b",
+"count": 219,
+"lv": [
+67,
+76,
+76
+]
+},
+{
+"id": "b2235ac7-0ced-5145-be32-ffd24693e82d",
+"slug": "kvadratik-funksiya",
+"no": 58,
+"title": "Kvadratik funksiya",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Kvadratik funksiya, parabola uchi, simmetriya o‘qi va xossalari",
+"formula": "x_0=-\\frac b{2a}",
+"count": 199,
+"lv": [
+67,
+67,
+65
+]
+},
+{
+"id": "d1fa13ee-63da-5f5f-a8f4-239b781a00da",
+"slug": "kvadratik-funksiya-shakllari",
+"no": 59,
+"title": "Kvadratik funksiya shakllari",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Kvadratik funksiyaning standart, cho‘qqi va ildiz shakllari hamda grafik tahlili",
+"formula": "y=a(x-h)^2+k",
+"count": 199,
+"lv": [
+67,
+67,
+65
+]
+},
+{
+"id": "4ad234be-f655-52d3-804f-881b16cb8909",
+"slug": "grafik-almashtirishlar",
+"no": 60,
+"title": "Grafik almashtirishlar",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Grafik almashtirishlar (siljitish, cho‘zish, akslantirish, modul qo‘yish)",
+"formula": "y=f(x-a)+b",
+"count": 209,
+"lv": [
+67,
+67,
+75
+]
+},
+{
+"id": "8976cbe5-4d99-5e0e-89bb-6192af631e28",
+"slug": "kasr-chiziqli-funksiya",
+"no": 61,
+"title": "Kasr-chiziqli, darajali, ildiz funksiyalar",
+"subject": "Algebra",
+"section": "VII. Funksiyalar va grafikli tahlil",
+"description": "Kasr-chiziqli, darajali, ildiz funksiyalar va tenglamalarni grafik yordamida tahlil qilish",
+"formula": "y=\\frac{ax+b}{cx+d}",
+"count": 203,
+"lv": [
+64,
+67,
+72
+]
+},
+{
+"id": "38d31e96-8004-5d20-89e2-1e3c095a7e5a",
+"slug": "sonli-ketma-ketliklar",
+"no": 62,
+"title": "Sonli ketma-ketliklar",
+"subject": "Algebra",
+"section": "VIII. Progressiyalar va matnli masalalar",
+"description": "Sonli ketma-ketliklar va rekurrent formulalar",
+"formula": "a_{n+1}=f(a_n)",
+"count": 217,
+"lv": [
+67,
+67,
+83
+]
+},
+{
+"id": "37174481-73f3-55d4-87a4-e6a397ca99a2",
+"slug": "arifmetik-progressiya",
+"no": 63,
+"title": "Arifmetik progressiya",
+"subject": "Algebra",
+"section": "VIII. Progressiyalar va matnli masalalar",
+"description": "Arifmetik progressiya va uning $n$-hadi",
+"formula": "a_n=a_1+(n-1)d",
+"count": 208,
+"lv": [
+67,
+67,
+74
+]
+},
+{
+"id": "df27dbb1-adf2-5b5b-8443-e8678a80cd77",
+"slug": "arifmetik-progressiya-yigindisi",
+"no": 64,
+"title": "Arifmetik progressiya yig‘indisi",
+"subject": "Algebra",
+"section": "VIII. Progressiyalar va matnli masalalar",
+"description": "Arifmetik progressiya xossalari va dastlabki $n$ ta hadining yig‘indisi",
+"formula": "S_n=\\frac{a_1+a_n}2\\cdot n",
+"count": 208,
+"lv": [
+67,
+67,
+74
+]
+},
+{
+"id": "9d31b9f3-53e9-5e71-bc57-7e9460c7ac6d",
+"slug": "geometrik-progressiya",
+"no": 65,
+"title": "Geometrik progressiya",
+"subject": "Algebra",
+"section": "VIII. Progressiyalar va matnli masalalar",
+"description": "Geometrik progressiya, uning $n$-hadi va dastlabki $n$ ta hadining yig‘indisi",
+"formula": "b_n=b_1q^{n-1}",
+"count": 217,
+"lv": [
+67,
+76,
+74
+]
+},
+{
+"id": "9c53ae1e-89ce-5887-85be-8f51a1a737d4",
+"slug": "cheksiz-progressiya",
+"no": 66,
+"title": "Cheksiz progressiya, aralash masalalar",
+"subject": "Algebra",
+"section": "VIII. Progressiyalar va matnli masalalar",
+"description": "Cheksiz kamayuvchi geometrik progressiya va aralash progressiya masalalari",
+"formula": "S=\\frac{b_1}{1-q}",
+"count": 202,
+"lv": [
+61,
+67,
+74
+]
+},
+{
+"id": "51dfdf1e-5ffc-5c53-b932-2a0ff5eebced",
+"slug": "harakat-masalalari",
+"no": 67,
+"title": "Harakatga oid masalalar",
+"subject": "Algebra",
+"section": "VIII. Progressiyalar va matnli masalalar",
+"description": "Matnli masalalar (1-qism): harakatga oid masalalar (oqim bo‘ylab, qarama-qarshi, quvib yetish)",
+"formula": "s=v\\cdot t",
+"count": 208,
+"lv": [
+67,
+67,
+74
+]
+},
+{
+"id": "731a6b0f-8c19-59ee-a1ab-44dce7aa46e4",
+"slug": "ish-masalalari",
+"no": 68,
+"title": "Ish va quvur masalalari",
+"subject": "Algebra",
+"section": "VIII. Progressiyalar va matnli masalalar",
+"description": "Matnli masalalar (2-qism): birgalikda bajariladigan ish va hovuz/quvur masalalari",
+"formula": "\\frac1a+\\frac1b=\\frac1t",
+"count": 208,
+"lv": [
+67,
+67,
+74
+]
+},
+{
+"id": "45bf0ee2-486a-57af-a553-318ee873ced9",
+"slug": "aralashma-masalalari",
+"no": 69,
+"title": "Aralashma va iqtisodiy masalalar",
+"subject": "Algebra",
+"section": "VIII. Progressiyalar va matnli masalalar",
+"description": "Matnli masalalar (3-qism): aralashma, qotishma, konsentratsiya va iqtisodiy/SAT modellar",
+"formula": "m_1p_1+m_2p_2=(m_1+m_2)p",
+"count": 208,
+"lv": [
+67,
+67,
+74
+]
+},
+{
+"id": "bb028f49-5cde-5bf2-b57b-e142c894cbdf",
+"slug": "korsatkichli-funksiya",
+"no": 70,
+"title": "Ko‘rsatkichli funksiya",
+"subject": "Algebra",
+"section": "IX. Ko‘rsatkichli va logarifmik funksiyalar",
+"description": "Ko‘rsatkichli funksiya, grafigi va eksponensial o‘sish/kamayish modellari",
+"formula": "y=a^x",
+"count": 226,
+"lv": [
+76,
+76,
+74
+]
+},
+{
+"id": "20052344-eb0c-543b-b0d0-49560ab7e713",
+"slug": "korsatkichli-tenglamalar",
+"no": 71,
+"title": "Ko‘rsatkichli tenglamalar",
+"subject": "Algebra",
+"section": "IX. Ko‘rsatkichli va logarifmik funksiyalar",
+"description": "Ko‘rsatkichli tenglamalar va ularning sistemalari",
+"formula": "a^{f(x)}=a^{g(x)}",
+"count": 217,
+"lv": [
+76,
+76,
+65
+]
+},
+{
+"id": "031d616b-0c3e-5080-a85f-54df369522da",
+"slug": "korsatkichli-tengsizliklar",
+"no": 72,
+"title": "Ko‘rsatkichli tengsizliklar",
+"subject": "Algebra",
+"section": "IX. Ko‘rsatkichli va logarifmik funksiyalar",
+"description": "Ko‘rsatkichli tengsizliklar va ularning sistemalari",
+"formula": "a^{f(x)}>a^{g(x)}",
+"count": 217,
+"lv": [
+76,
+76,
+65
+]
+},
+{
+"id": "b86cb691-fe76-590a-b44c-ebd4bdbc330c",
+"slug": "logarifm",
+"no": 73,
+"title": "Logarifm va xossalari",
+"subject": "Algebra",
+"section": "IX. Ko‘rsatkichli va logarifmik funksiyalar",
+"description": "Logarifm tushunchasi, asosiy ayniyati va xossalari",
+"formula": "\\log_ab=c\\iff a^c=b",
+"count": 217,
+"lv": [
+76,
+76,
+65
+]
+},
+{
+"id": "14f2ff7d-7ed9-5454-9109-d273027bb482",
+"slug": "logarifmni-almashtirish",
+"no": 74,
+"title": "Logarifmni shakl almashtirish",
+"subject": "Algebra",
+"section": "IX. Ko‘rsatkichli va logarifmik funksiyalar",
+"description": "Logarifmik ifodalarni shakl almashtirish (asosni almashtirish formulasi)",
+"formula": "\\log_ab=\\frac{\\log_cb}{\\log_ca}",
+"count": 208,
+"lv": [
+67,
+76,
+65
+]
+},
+{
+"id": "d441ba95-1740-5837-b37b-b395cff620db",
+"slug": "logarifmik-funksiya",
+"no": 75,
+"title": "Logarifmik funksiya",
+"subject": "Algebra",
+"section": "IX. Ko‘rsatkichli va logarifmik funksiyalar",
+"description": "Logarifmik funksiya, aniqlanish sohasi, qiymatlar to‘plami va grafigi",
+"formula": "y=\\log_ax",
+"count": 226,
+"lv": [
+76,
+76,
+74
+]
+},
+{
+"id": "7add5755-00e8-52c1-89e5-215bd263e6c9",
+"slug": "logarifmik-tenglamalar",
+"no": 76,
+"title": "Logarifmik tenglamalar",
+"subject": "Algebra",
+"section": "IX. Ko‘rsatkichli va logarifmik funksiyalar",
+"description": "Logarifmik tenglamalar va ularning sistemalari",
+"formula": "\\log_af(x)=b",
+"count": 217,
+"lv": [
+76,
+76,
+65
+]
+},
+{
+"id": "bd6e999b-8375-50e0-aae6-5beff6c89d7a",
+"slug": "logarifmik-tengsizliklar",
+"no": 77,
+"title": "Logarifmik tengsizliklar",
+"subject": "Algebra",
+"section": "IX. Ko‘rsatkichli va logarifmik funksiyalar",
+"description": "Logarifmik tengsizliklar (va ratsionallashtirish usuli)",
+"formula": "\\log_af(x)>\\log_ag(x)",
+"count": 208,
+"lv": [
+67,
+76,
+65
+]
+},
+{
+"id": "515be21f-b444-5c82-82be-4c31deec7d89",
+"slug": "burchak-olchovi",
+"no": 78,
+"title": "Burchak o‘lchovi, birlik aylana",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Burchakning gradus va radian o‘lchovi. Birlik aylana va trigonometrik funksiyalar",
+"formula": "180^\\circ=\\pi",
+"count": 222,
+"lv": [
+76,
+76,
+70
+]
+},
+{
+"id": "a68c5878-755a-5cef-8f19-395c2f0fa040",
+"slug": "trigonometrik-jadval",
+"no": 79,
+"title": "Ishoralar, jadval, juft-toqlik",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Trigonometrik funksiyalarning ishoralari, jadval qiymatlari va juft-toqligi",
+"formula": "\\sin30^\\circ=\\frac12",
+"count": 217,
+"lv": [
+76,
+76,
+65
+]
+},
+{
+"id": "11cd44eb-26c2-5082-bbcc-12bb35908300",
+"slug": "trigonometrik-ayniyatlar",
+"no": 80,
+"title": "Asosiy ayniyatlar",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Asosiy trigonometrik ayniyatlar",
+"formula": "\\sin^2\\alpha+\\cos^2\\alpha=1",
+"count": 193,
+"lv": [
+67,
+60,
+66
+]
+},
+{
+"id": "3b50c53e-023e-537a-b6ed-0a9538e0d4c1",
+"slug": "keltirish-formulalari",
+"no": 81,
+"title": "Keltirish formulalari",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Keltirish formulalari",
+"formula": "\\sin(90^\\circ-\\alpha)=\\cos\\alpha",
+"count": 204,
+"lv": [
+67,
+67,
+70
+]
+},
+{
+"id": "f5676a22-e992-56ec-b5ab-0fe1e52c016e",
+"slug": "qoshish-formulalari",
+"no": 82,
+"title": "Qo‘shish formulalari",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Qo‘shish formulalari ($\\sin(\\alpha \\pm \\beta)$, $\\cos(\\alpha \\pm \\beta)$, $\\tg(\\alpha \\pm \\beta)$)",
+"formula": "\\sin(\\alpha+\\beta)=\\sin\\alpha\\cos\\beta+\\cos\\alpha\\sin\\beta",
+"count": 211,
+"lv": [
+67,
+61,
+83
+]
+},
+{
+"id": "94a48513-2764-5934-9fe3-7df57168e346",
+"slug": "ikkilangan-burchak",
+"no": 83,
+"title": "Ikkilangan va yarim burchak",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Ikkilangan va yarim burchak formulalari",
+"formula": "\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha",
+"count": 192,
+"lv": [
+60,
+69,
+63
+]
+},
+{
+"id": "760bd699-ac43-5aec-852f-4901a9eead1d",
+"slug": "yigindi-va-kopaytma",
+"no": 84,
+"title": "Yig‘indi va ko‘paytma formulalari",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Yig‘indini ko‘paytmaga va ko‘paytmani yig‘indiga aylantirish formulalari",
+"formula": "\\sin x+\\sin y=2\\sin\\tfrac{x+y}2\\cos\\tfrac{x-y}2",
+"count": 198,
+"lv": [
+67,
+59,
+72
+]
+},
+{
+"id": "9e6130b4-ffec-5ec0-af13-48bd0b6a0e8b",
+"slug": "teskari-trigonometrik-funksiyalar",
+"no": 85,
+"title": "Teskari trigonometrik funksiyalar",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Teskari trigonometrik funksiyalar ($\\arcsin, \\arccos, \\arctg, \\arcctg$)",
+"formula": "\\arcsin x+\\arccos x=\\frac\\pi2",
+"count": 199,
+"lv": [
+67,
+67,
+65
+]
+},
+{
+"id": "cc335270-dcec-564d-86fb-bd55e5302d97",
+"slug": "trigonometrik-grafiklar",
+"no": 86,
+"title": "Trigonometrik funksiyalar grafigi",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Trigonometrik funksiyalarning xossalari, davri, eng katta/kichik qiymati va grafiklari",
+"formula": "y=A\\sin(kx+b)",
+"count": 217,
+"lv": [
+67,
+76,
+74
+]
+},
+{
+"id": "b409baf9-a775-5ca6-85d7-00e69e1d0717",
+"slug": "trigonometrik-tenglamalar",
+"no": 87,
+"title": "Trigonometrik tenglamalar",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Trigonometrik tenglamalar va ularning sistemalari",
+"formula": "\\sin x=a",
+"count": 236,
+"lv": [
+79,
+98,
+59
+]
+},
+{
+"id": "08596105-3702-5a37-9f7f-20bf7cac69f4",
+"slug": "trigonometrik-tengsizliklar",
+"no": 88,
+"title": "Trigonometrik tengsizliklar",
+"subject": "Algebra",
+"section": "X. Trigonometriya",
+"description": "Trigonometrik tengsizliklar va ularning sistemalari",
+"formula": "\\sin x>a",
+"count": 246,
+"lv": [
+79,
+89,
+78
+]
+},
+{
+"id": "34c01688-1bfc-5046-9841-2376aeaafae6",
+"slug": "limit",
+"no": 89,
+"title": "Limit",
+"subject": "Algebra",
+"section": "XI. Matematik analiz asoslari",
+"description": "Ketma-ketlik va funksiya limiti. Ajoyib limitlar",
+"formula": "\\lim_{x\\to0}\\frac{\\sin x}x=1",
+"count": 230,
+"lv": [
+67,
+89,
+74
+]
+},
+{
+"id": "faa756cc-df27-5fa4-9744-b13d336a3e53",
+"slug": "hosila",
+"no": 90,
+"title": "Hosila va qoidalar",
+"subject": "Algebra",
+"section": "XI. Matematik analiz asoslari",
+"description": "Hosila tushunchasi, sodda funksiyalar hosilasi va hosila olish qoidalari",
+"formula": "(x^n)'=nx^{n-1}",
+"count": 223,
+"lv": [
+69,
+76,
+78
+]
+},
+{
+"id": "2aef476d-4686-5a64-90e1-c880bbedb1fd",
+"slug": "murakkab-funksiya-hosilasi",
+"no": 91,
+"title": "Murakkab funksiya hosilasi",
+"subject": "Algebra",
+"section": "XI. Matematik analiz asoslari",
+"description": "Murakkab funksiya hosilasi",
+"formula": "\\bigl(f(g(x))\\bigr)'=f'(g)\\cdot g'",
+"count": 204,
+"lv": [
+69,
+78,
+57
+]
+},
+{
+"id": "69b9bbb9-e2f5-584a-9475-1d1e44921984",
+"slug": "urinma-va-tezlik",
+"no": 92,
+"title": "Urinma va tezlik",
+"subject": "Algebra",
+"section": "XI. Matematik analiz asoslari",
+"description": "Hosilaning geometrik (urinma tenglamasi) va fizik/mexanik ma’nosi",
+"formula": "y=f(x_0)+f'(x_0)(x-x_0)",
+"count": 218,
+"lv": [
+67,
+77,
+74
+]
+},
+{
+"id": "ebb5e2e5-2037-5450-8e39-affdac28bdbd",
+"slug": "ekstremumlar",
+"no": 93,
+"title": "Ekstremum va eng katta qiymat",
+"subject": "Algebra",
+"section": "XI. Matematik analiz asoslari",
+"description": "Hosila yordamida funksiyani tekshirish: o‘sish-kamayish, ekstremumlar va eng katta/kichik qiymat",
+"formula": "f'(x)=0",
+"count": 210,
+"lv": [
+67,
+77,
+66
+]
+},
+{
+"id": "dbf1b2ba-d622-555f-bf4c-ffdd1382b885",
+"slug": "boshlangich-funksiya",
+"no": 94,
+"title": "Boshlang‘ich funksiya",
+"subject": "Algebra",
+"section": "XI. Matematik analiz asoslari",
+"description": "Boshlang‘ich funksiya va aniqmas integral (jadval va integrallash usullari)",
+"formula": "\\int f(x)\\,dx=F(x)+C",
+"count": 212,
+"lv": [
+67,
+78,
+67
+]
+},
+{
+"id": "82a3b554-470d-5789-a9b7-5fcfe2e854a8",
+"slug": "aniq-integral",
+"no": 95,
+"title": "Aniq integral",
+"subject": "Algebra",
+"section": "XI. Matematik analiz asoslari",
+"description": "Aniq integral (Nyuton–Leybnits formulasi) va xossalari",
+"formula": "\\int_a^bf(x)\\,dx=F(b)-F(a)",
+"count": 214,
+"lv": [
+69,
+89,
+56
+]
+},
+{
+"id": "ddd6cba3-21a0-58a8-9132-0b17e82ec484",
+"slug": "yuza-va-integral",
+"no": 96,
+"title": "Yuza va integral tadbiqlari",
+"subject": "Algebra",
+"section": "XI. Matematik analiz asoslari",
+"description": "Egri chiziqli trapetsiya yuzi va integralning tadbiqlari",
+"formula": "S=\\int_a^b\\bigl(f-g\\bigr)dx",
+"count": 214,
+"lv": [
+66,
+89,
+59
+]
+},
+{
+"id": "00001ad5-cbc2-5852-b7dd-5e58be97bbf6",
+"slug": "toplamlar",
+"no": 97,
+"title": "To‘plamlar va Venn",
+"subject": "Algebra",
+"section": "XII. To‘plamlar, kombinatorika, statistika va oliy algebra elementlari",
+"description": "To‘plamlar nazariyasi va Eyler–Venn diagrammalari",
+"formula": "A\\cup B,\\quad A\\cap B",
+"count": 226,
+"lv": [
+82,
+77,
+67
+]
+},
+{
+"id": "31c5db84-6502-526b-b9d2-c2d2189684b0",
+"slug": "kombinatorika",
+"no": 98,
+"title": "Kombinatorika va binom",
+"subject": "Algebra",
+"section": "XII. To‘plamlar, kombinatorika, statistika va oliy algebra elementlari",
+"description": "Kombinatorika asoslari (o‘rin almashtirish, o‘rinlashtirish, guruhlash) va Nyuton binomi",
+"formula": "C_n^k=\\frac{n!}{k!\\,(n-k)!}",
+"count": 227,
+"lv": [
+76,
+87,
+64
+]
+},
+{
+"id": "e9b4c52d-5e82-5e62-8aeb-c64d51bc425d",
+"slug": "ehtimollar",
+"no": 99,
+"title": "Ehtimollar nazariyasi",
+"subject": "Algebra",
+"section": "XII. To‘plamlar, kombinatorika, statistika va oliy algebra elementlari",
+"description": "Ehtimollar nazariyasi (klassik, shartli, qo‘shish/ko‘paytirish qoidasi, Bernulli formulasi)",
+"formula": "P(A)=\\frac mn",
+"count": 220,
+"lv": [
+76,
+77,
+67
+]
+},
+{
+"id": "ebe54b98-d409-5f8c-8138-927e7237e094",
+"slug": "statistika",
+"no": 100,
+"title": "Statistika va ma’lumotlar",
+"subject": "Algebra",
+"section": "XII. To‘plamlar, kombinatorika, statistika va oliy algebra elementlari",
+"description": "Statistika va ma’lumotlar tahlili",
+"formula": "\\overline x=\\frac{x_1+\\dots+x_n}n",
+"count": 219,
+"lv": [
+76,
+76,
+67
+]
+},
+{
+"id": "e6629353-02bf-5589-8e76-96e1fdd0d04a",
+"slug": "kompleks-sonlar",
+"no": 101,
+"title": "Kompleks sonlar",
+"subject": "Algebra",
+"section": "XII. To‘plamlar, kombinatorika, statistika va oliy algebra elementlari",
+"description": "Kompleks sonlar va ular ustida amallar",
+"formula": "i^2=-1",
+"count": 229,
+"lv": [
+76,
+76,
+77
+]
+},
+{
+"id": "2f411bc6-fd81-5395-974f-44ce38c4e061",
+"slug": "matritsalar",
+"no": 102,
+"title": "Matritsa va determinant",
+"subject": "Algebra",
+"section": "XII. To‘plamlar, kombinatorika, statistika va oliy algebra elementlari",
+"description": "Matritsalar va determinantlar",
+"formula": "\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc",
+"count": 229,
+"lv": [
+76,
+76,
+77
+]
+},
+{
+"id": "3dbd6173-12fa-5649-895d-d856481c3c4f",
+"slug": "uchburchaklar-va-pifagor",
+"no": 1,
+"title": "Uchburchaklar va Pifagor teoremasi",
+"subject": "Geometriya",
+"section": "Geometriya",
+"description": "Tomon, burchak va yuzlar, o‘xshashlik, kosinuslar teoremasi.",
+"formula": "a^2+b^2=c^2",
+"count": 84,
+"lv": [
+28,
+28,
+28
+]
+},
+{
+"id": "b8a341c8-84bf-5481-8bd4-623c7489145b",
+"slug": "aylana-va-doira",
+"no": 2,
+"title": "Aylana va doira",
+"subject": "Geometriya",
+"section": "Geometriya",
+"description": "Yoy va sektor, vatar, urinma, ichki chizilgan burchak.",
+"formula": "S=\\pi R^2,\\quad C=2\\pi R",
+"count": 84,
+"lv": [
+28,
+28,
+28
+]
+}
+]

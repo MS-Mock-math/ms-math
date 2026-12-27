@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --page: #080C17; --page-2: #0B1120;
+    --fg: 255 255 255; --sink: 0 0 0; --sink-a: 1; --night: 6 9 19; --menu: 11 17 32;
+    --ink: 248 250 252; --body: 203 213 225; --dim: 148 163 184;
+    --cyan-100: 207 250 254; --cyan-200: 165 243 252; --cyan-300: 103 232 249;
+    --emerald-200: 167 243 208; --emerald-300: 110 231 183; --emerald-500: 16 185 129;
+    --rose-200: 254 205 211; --rose-300: 253 164 175;
+    --amber-100: 254 243 199; --amber-200: 253 230 138; --amber-300: 252 211 77; --amber-950: 69 26 3;
+    --indigo-300: 165 180 252;
+    --card: rgb(255 255 255 / 0.055); --card-line: rgb(255 255 255 / 0.12); --bar: rgb(14 22 40 / 0.88);
+    --pill: rgb(255 255 255 / 0.15); --orb: 1;
+    --shadow-glass: 0 14px 36px -22px rgb(0 0 0 / 0.7);
+    --shadow-cta: inset 0 1px 0 rgb(255 255 255 / 0.3), 0 10px 26px -12px rgb(34 130 246 / 0.6);
+    --fig-line: #67E8F9; --fig-soft: rgb(148 163 184 / 0.75); --fig-grid: rgb(148 163 184 / 0.2); --fig-cor: #FDA4AF; --fig-bg: #0E1628; --fig-lem: #FDE047; --fig-ind: #A5B4FC;
+  }
+  /* Yorug‘ rejim: qog‘ozga yaqin fon, matn va belgilar to‘qroq. Har rang oq fonda kamida 4,5:1 kontrast beradi. */
+  :root[data-theme='light'] {
+    color-scheme: light;
+    --page: #F4F6FA; --page-2: #EEF2F8;
+    --fg: 15 23 42; --sink: 15 23 42; --sink-a: 0.22; --night: 255 255 255; --menu: 255 255 255;
+    --ink: 15 23 42; --body: 51 65 85; --dim: 84 98 119;
+    --cyan-100: 22 78 99; --cyan-200: 21 94 117; --cyan-300: 14 116 144;
+    --emerald-200: 6 95 70; --emerald-300: 4 120 87; --emerald-500: 5 150 105;
+    --rose-200: 159 18 57; --rose-300: 190 18 60;
+    --amber-100: 120 53 15; --amber-200: 146 64 14; --amber-300: 180 83 9; --amber-950: 255 255 255;
+    --indigo-300: 67 56 202;
+    --card: #FFFFFF; --card-line: rgb(15 23 42 / 0.1); --bar: rgb(255 255 255 / 0.9);
+    --pill: #FFFFFF; --orb: 0.35;
+    --shadow-glass: 0 1px 2px rgb(15 23 42 / 0.05), 0 12px 28px -20px rgb(15 23 42 / 0.25);
+    --shadow-cta: 0 8px 20px -10px rgb(37 99 235 / 0.55);
+    --fig-line: #0E7490; --fig-soft: rgb(71 85 105 / 0.8); --fig-grid: rgb(71 85 105 / 0.18); --fig-cor: #BE123C; --fig-bg: #FFFFFF; --fig-lem: #A16207; --fig-ind: #4338CA;
+  }
+  html { background: linear-gradient(var(--page), var(--page-2)) fixed var(--page); -webkit-tap-highlight-color: transparent; }
+  body { @apply min-h-dvh font-sans text-body antialiased; }
+  h1, h2, h3 { @apply text-ink; text-wrap: balance; }
+  button, a, input { touch-action: manipulation; }
+  :focus-visible { outline: 2px solid rgb(var(--cyan-300)); outline-offset: 3px; }
+}
+
+@layer components {
+  .glass { @apply border shadow-glass; background: var(--card); border-color: var(--card-line); }
+  .glass-strong { @apply border shadow-glass backdrop-blur-xl; background: var(--bar); border-color: var(--card-line); }
+  /* Tanlangan bo‘lim belgisi. Gradient faqat asosiy tugmada (.btn-cta) qoladi. */
+  .pill { background: var(--pill); box-shadow: 0 1px 3px rgb(15 23 42 / 0.16); }
+
+  /* Kursor ortidan yuradigan yorug‘lik; --mx/--my ni lib/spotlight.ts yozadi */
+  .spot { position: relative; isolation: isolate; }
+  .spot::before {
+    content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; opacity: 0;
+    background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgb(var(--cyan-300) / 0.1), transparent 70%);
+    transition: opacity 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @media (hover: hover) { .spot:hover::before { opacity: 1; } }
+
+  .option-idle { background: var(--card); border-color: rgb(var(--fg) / 0.17); }
+
+  /* Kitob xaritasi: rang ikkala rejimda bir xil, zaif katak pastidagi chiziq bilan ham ajraladi */
+  .map-good { background: #4ADE9F; color: #052E1F; }
+  .map-weak { background: #FBC02D; color: #3B2300; box-shadow: inset 0 -4px 0 #B45309; }
+  :root[data-theme='light'] :is(.btn-glass, .btn-icon, .field) { background: #FFFFFF; }
+  :root[data-theme='light'] .btn-glass:hover, :root[data-theme='light'] .btn-icon:hover { background: #F1F4F9; }
+
+  .lift { @apply transition-[transform,border-color,background-color] duration-300 ease-out; }
+  @media (hover: hover) { .lift:hover { transform: translateY(-2px); border-color: rgb(var(--fg) / 0.28); } }
+  .lift:active { transform: scale(0.98); }
+
+  .btn { @apply inline-flex min-h-11 select-none items-center justify-center gap-2 rounded-2xl px-5 text-[15px] font-semibold transition-[transform,background-color,border-color,opacity] duration-200 ease-out active:scale-[0.98] disabled:pointer-events-none disabled:opacity-40; }
+  .btn-cta { @apply btn bg-gradient-to-r from-cyan-600 to-indigo-600 text-white shadow-cta hover:from-cyan-500 hover:to-indigo-500; }
+  .btn-glass { @apply btn border border-white/15 bg-white/[0.07] text-ink hover:border-white/30 hover:bg-white/[0.12]; }
+  .btn-icon { @apply grid size-11 shrink-0 place-items-center rounded-2xl border border-white/15 bg-white/[0.07] text-ink transition-[transform,background-color,border-color] duration-200 ease-out hover:border-white/30 hover:bg-white/[0.12] active:scale-[0.98]; }
+  .field { @apply h-12 w-full rounded-2xl border border-white/15 bg-white/[0.06] px-4 text-base text-ink placeholder:text-dim transition-colors focus:border-cyan-300/60 focus:outline-none focus:ring-2 focus:ring-cyan-300/30; }
+}
+
+.katex { font-size: 1.08em; color: inherit; }
+/* Uzun formula sahifani emas, o‘zini suradi */
+.math-block { overflow-x: auto; overflow-y: hidden; padding-block: 0.2em; scrollbar-width: none; }
+.math-block::-webkit-scrollbar { display: none; }
+
+@media (pointer: coarse) { .orb { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) {
+  .orb { animation: none !important; }
+  *, ::before, ::after { transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .lift:hover, .lift:active, .btn:active, .btn-icon:active { transform: none; }
+}
+
+/* Rejim almashishi (lib/theme.ts): ustki qatlam aylana shaklida qirqiladi, ostkisi joyida turadi */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+[data-flip='close']::view-transition-old(root) { z-index: 1; }
+[data-flip='close']::view-transition-new(root) { z-index: 0; }
+[data-flip] :is(*, ::before, ::after) { transition: none !important; }

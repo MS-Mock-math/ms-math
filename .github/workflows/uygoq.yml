@@ -1,0 +1,11 @@
+name: Bazani uygoq saqlash
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+jobs:
+  sorov:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsS "https://mgfkycwatvvtmhhlsrfz.supabase.co/rest/v1/topics?select=slug&limit=1" -H "apikey: sb_publishable_VQBE9Q0s9fCzhwEQNF3E0A_16Y5Py2L"
